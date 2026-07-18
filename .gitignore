@@ -1,0 +1,22 @@
+# Employer-provided recruitment and source materials — never publish
+private/
+source-materials/
+upload/
+retrieved/
+public_work/
+
+*.pbix
+*.xlsx
+*.xls
+*.doc
+*.docx
+
+MOJ_*
+Pre-interview*
+*Analyst (Level 1)*
+
+# Local and operating-system files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
